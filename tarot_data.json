@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "m00",
+    "name": "The Fool",
+    "name_vi": "Chàng Khờ",
+    "image": "assets/images/m00.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Khởi đầu", "Tự do", "Ngây thơ", "Liều lĩnh"],
+    "meaning": {
+      "upright": "Một sự khởi đầu mới đầy hứng khởi. Bạn đang bước vào hành trình với niềm tin ngây thơ và lạc quan. Hãy dám mạo hiểm.",
+      "reversed": "Cẩn thận với sự liều lĩnh ngu ngốc. Bạn có thể đang hành động thiếu suy nghĩ hoặc quá ngây thơ trước rủi ro."
+    }
+  },
+  {
+    "id": "m01",
+    "name": "The Magician",
+    "name_vi": "Pháp Sư",
+    "image": "assets/images/m01.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Kỹ năng", "Tập trung", "Hành động", "Biểu hiện"],
+    "meaning": {
+      "upright": "Bạn có đủ mọi nguồn lực và kỹ năng để biến ước mơ thành hiện thực. Đây là lúc để hành động và thể hiện bản thân.",
+      "reversed": "Cảnh báo về sự lừa dối, thao túng hoặc lãng phí tài năng. Bạn có thể đang do dự hoặc thiếu kế hoạch."
+    }
+  },
+  {
+    "id": "m02",
+    "name": "The High Priestess",
+    "name_vi": "Nữ Tư Tế",
+    "image": "assets/images/m02.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Trực giác", "Bí ẩn", "Tiềm thức", "Tĩnh lặng"],
+    "meaning": {
+      "upright": "Hãy lắng nghe trực giác mách bảo. Có những bí mật hoặc kiến thức đang ẩn giấu cần sự tĩnh lặng để thấu hiểu.",
+      "reversed": "Bạn đang phớt lờ tiếng nói bên trong mình. Cẩn thận với những bí mật bị lộ hoặc sự hời hợt."
+    }
+  },
+  {
+    "id": "m03",
+    "name": "The Empress",
+    "name_vi": "Nữ Hoàng",
+    "image": "assets/images/m03.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Màu mỡ", "Sáng tạo", "Thiên nhiên", "Nuôi dưỡng"],
+    "meaning": {
+      "upright": "Thời kỳ của sự sinh sôi, nảy nở và sáng tạo. Tình yêu, nghệ thuật và vẻ đẹp đang bao quanh bạn.",
+      "reversed": "Sự phụ thuộc quá mức vào người khác, hoặc thiếu hụt cảm hứng sáng tạo. Cẩn thận vấn đề gia đình."
+    }
+  },
+  {
+    "id": "m04",
+    "name": "The Emperor",
+    "name_vi": "Hoàng Đế",
+    "image": "assets/images/m04.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Quyền lực", "Cấu trúc", "Ổn định", "Lãnh đạo"],
+    "meaning": {
+      "upright": "Biểu tượng của kỷ luật, trật tự và quyền lực. Bạn cần lập kế hoạch vững chắc và dùng lý trí để giải quyết vấn đề.",
+      "reversed": "Sự độc đoán, cứng nhắc hoặc lạm dụng quyền lực. Đôi khi nó ám chỉ sự thiếu kỷ luật."
+    }
+  },
+  {
+    "id": "m05",
+    "name": "The Hierophant",
+    "name_vi": "Giáo Hoàng",
+    "image": "assets/images/m05.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Truyền thống", "Niềm tin", "Giáo dục", "Tôn giáo"],
+    "meaning": {
+      "upright": "Tuân theo các quy tắc truyền thống và chuẩn mực xã hội. Tìm kiếm lời khuyên từ những người có kinh nghiệm hoặc tâm linh.",
+      "reversed": "Phá vỡ quy tắc, thách thức hiện trạng hoặc cảm thấy bị gò bó bởi các hủ tục."
+    }
+  },
+  {
+    "id": "m06",
+    "name": "The Lovers",
+    "name_vi": "Tình Nhân",
+    "image": "assets/images/m06.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Tình yêu", "Lựa chọn", "Hòa hợp", "Giá trị"],
+    "meaning": {
+      "upright": "Một mối quan hệ sâu sắc hoặc một lựa chọn quan trọng từ trái tim. Sự hòa hợp giữa hai tâm hồn.",
+      "reversed": "Sự mất cân bằng, xung đột trong mối quan hệ hoặc đưa ra lựa chọn sai lầm về tình cảm."
+    }
+  },
+  {
+    "id": "m07",
+    "name": "The Chariot",
+    "name_vi": "Cỗ Xe",
+    "image": "assets/images/m07.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Chiến thắng", "Ý chí", "Kiểm soát", "Quyết tâm"],
+    "meaning": {
+      "upright": "Tiến về phía trước với ý chí sắt đá. Bạn sẽ vượt qua trở ngại nhờ sự kiểm soát và quyết tâm cao độ.",
+      "reversed": "Mất kiểm soát, phương hướng hoặc bị áp lực đè nén. Cần xem lại cách bạn đang lèo lái cuộc đời."
+    }
+  },
+  {
+    "id": "m08",
+    "name": "Strength",
+    "name_vi": "Sức Mạnh",
+    "image": "assets/images/m08.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Can đảm", "Kiên nhẫn", "Nội lực", "Từ bi"],
+    "meaning": {
+      "upright": "Sức mạnh không đến từ cơ bắp mà từ nội lực và sự kiên nhẫn. Hãy dùng sự mềm mỏng để hóa giải khó khăn.",
+      "reversed": "Sự yếu đuối, thiếu tự tin hoặc để nỗi sợ hãi chi phối hành động của bạn."
+    }
+  },
+  {
+    "id": "m09",
+    "name": "The Hermit",
+    "name_vi": "Ẩn Sĩ",
+    "image": "assets/images/m09.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Cô độc", "Suy ngẫm", "Tìm kiếm", "Nội tâm"],
+    "meaning": {
+      "upright": "Thời gian để rút lui khỏi ồn ào và suy ngẫm về con đường phía trước. Câu trả lời nằm bên trong bạn.",
+      "reversed": "Sự cô lập tiêu cực, trốn tránh xã hội hoặc cảm thấy lạc lõng không lối thoát."
+    }
+  },
+  {
+    "id": "m10",
+    "name": "Wheel of Fortune",
+    "name_vi": "Bánh Xe Số Phận",
+    "image": "assets/images/m10.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["May mắn", "Thay đổi", "Chu kỳ", "Định mệnh"],
+    "meaning": {
+      "upright": "Vận may đang đến. Cuộc sống luôn xoay vần và một chu kỳ mới tốt đẹp hơn đang bắt đầu.",
+      "reversed": "Gặp vận xui hoặc sự thay đổi không mong muốn. Hãy chấp nhận rằng có những thứ ngoài tầm kiểm soát."
+    }
+  },
+  {
+    "id": "m11",
+    "name": "Justice",
+    "name_vi": "Công Lý",
+    "image": "assets/images/m11.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Công bằng", "Sự thật", "Luật pháp", "Nhân quả"],
+    "meaning": {
+      "upright": "Mọi việc sẽ được phán xét công bằng. Sự thật sẽ phơi bày. Gieo nhân nào gặt quả nấy.",
+      "reversed": "Sự bất công, thiếu trung thực hoặc trốn tránh trách nhiệm pháp lý/đạo đức."
+    }
+  },
+  {
+    "id": "m12",
+    "name": "The Hanged Man",
+    "name_vi": "Người Treo Ngược",
+    "image": "assets/images/m12.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Hy sinh", "Góc nhìn mới", "Chờ đợi", "Buông bỏ"],
+    "meaning": {
+      "upright": "Cần tạm dừng và nhìn sự việc ở góc độ khác. Đôi khi phải hy sinh cái nhỏ để đạt cái lớn.",
+      "reversed": "Sự trì trệ vô ích, cứng đầu không chịu thay đổi hoặc đóng vai nạn nhân."
+    }
+  },
+  {
+    "id": "m13",
+    "name": "Death",
+    "name_vi": "Tử Thần",
+    "image": "assets/images/m13.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Kết thúc", "Chuyển hóa", "Buông bỏ", "Thay đổi"],
+    "meaning": {
+      "upright": "Đừng sợ hãi, đây không phải cái chết vật lý mà là sự kết thúc của một giai đoạn để mở ra cái mới tốt hơn.",
+      "reversed": "Kháng cự sự thay đổi, không chịu buông bỏ quá khứ đau buồn."
+    }
+  },
+  {
+    "id": "m14",
+    "name": "Temperance",
+    "name_vi": "Cân Bằng",
+    "image": "assets/images/m14.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Cân bằng", "Điều độ", "Kiên nhẫn", "Hòa hợp"],
+    "meaning": {
+      "upright": "Học cách cân bằng cảm xúc và lý trí. Sự kiên nhẫn và điều độ sẽ mang lại bình yên.",
+      "reversed": "Mất cân bằng, cực đoan hoặc hành động vội vàng gây hỏng việc."
+    }
+  },
+  {
+    "id": "m15",
+    "name": "The Devil",
+    "name_vi": "Ác Quỷ",
+    "image": "assets/images/m15.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Ràng buộc", "Cám dỗ", "Vật chất", "Nghiện ngập"],
+    "meaning": {
+      "upright": "Bị trói buộc bởi dục vọng, vật chất hoặc thói quen xấu. Bạn cảm thấy bất lực nhưng thực ra chìa khóa đang ở tay bạn.",
+      "reversed": "Giải thoát khỏi sự kìm kẹp, cai nghiện hoặc nhận ra sự thật để tìm tự do."
+    }
+  },
+  {
+    "id": "m16",
+    "name": "The Tower",
+    "name_vi": "Tòa Tháp",
+    "image": "assets/images/m16.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Sụp đổ", "Thảm họa", "Bất ngờ", "Thức tỉnh"],
+    "meaning": {
+      "upright": "Một sự thay đổi đột ngột phá vỡ nền tảng cũ kỹ. Đau đớn nhưng cần thiết để xây dựng lại cái mới đúng đắn hơn.",
+      "reversed": "Sợ hãi trước thay đổi, cố gắng níu kéo những thứ đã sụp đổ."
+    }
+  },
+  {
+    "id": "m17",
+    "name": "The Star",
+    "name_vi": "Ngôi Sao",
+    "image": "assets/images/m17.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Hy vọng", "Niềm tin", "Cảm hứng", "Chữa lành"],
+    "meaning": {
+      "upright": "Ánh sáng hy vọng sau cơn bão. Thời điểm để chữa lành vết thương và tin vào tương lai tươi sáng.",
+      "reversed": "Mất niềm tin, tuyệt vọng hoặc cảm thấy mất kết nối với bản thân."
+    }
+  },
+  {
+    "id": "m18",
+    "name": "The Moon",
+    "name_vi": "Mặt Trăng",
+    "image": "assets/images/m18.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Ảo ảnh", "Sợ hãi", "Tiềm thức", "Mơ hồ"],
+    "meaning": {
+      "upright": "Mọi thứ không như vẻ bề ngoài. Cẩn thận với sự lừa dối hoặc nỗi sợ hãi vô hình trong tâm trí.",
+      "reversed": "Sự thật được phơi bày, thoát khỏi sự hoang mang hoặc nỗi sợ hãi."
+    }
+  },
+  {
+    "id": "m19",
+    "name": "The Sun",
+    "name_vi": "Mặt Trời",
+    "image": "assets/images/m19.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Niềm vui", "Thành công", "Sức sống", "Rõ ràng"],
+    "meaning": {
+      "upright": "Lá bài tích cực nhất. Thành công, niềm vui và sự ấm áp đang chiếu rọi cuộc sống của bạn.",
+      "reversed": "Vẫn là tích cực nhưng niềm vui có thể bị trì hoãn hoặc bạn đang quá tự tin."
+    }
+  },
+  {
+    "id": "m20",
+    "name": "Judgement",
+    "name_vi": "Phán Xét",
+    "image": "assets/images/m20.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Đánh giá", "Tái sinh", "Tiếng gọi", "Tha thứ"],
+    "meaning": {
+      "upright": "Thời điểm nhìn lại quá khứ để đánh giá bản thân. Một cơ hội thứ hai hoặc sự giác ngộ đang đến.",
+      "reversed": "Phủ nhận sai lầm, sợ hãi sự phán xét hoặc không chịu thay đổi."
+    }
+  },
+  {
+    "id": "m21",
+    "name": "The World",
+    "name_vi": "Thế Giới",
+    "image": "assets/images/m21.jpg",
+    "type": "major",
+    "suit": null,
+    "keywords": ["Hoàn thành", "Trọn vẹn", "Du lịch", "Thành tựu"],
+    "meaning": {
+      "upright": "Kết thúc viên mãn của một hành trình dài. Bạn đã đạt được mục tiêu và sẵn sàng cho chương mới.",
+      "reversed": "Cảm giác dang dở, thiếu một chút nữa để hoàn thành hoặc trì hoãn kết quả."
+    }
+  },
+  {
+    "id": "w01",
+    "name": "Ace of Wands",
+    "name_vi": "Át Gậy",
+    "image": "assets/images/w01.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Sáng tạo", "Cảm hứng", "Cơ hội mới", "Tiềm năng"],
+    "meaning": {
+      "upright": "Một tia lửa sáng tạo hoặc cơ hội nghề nghiệp mới đang đến. Hãy nắm bắt ngay.",
+      "reversed": "Thiếu động lực, ý tưởng bị trì hoãn hoặc khởi đầu sai hướng."
+    }
+  },
+  {
+    "id": "w02",
+    "name": "Two of Wands",
+    "name_vi": "Hai Gậy",
+    "image": "assets/images/w02.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Lập kế hoạch", "Tầm nhìn", "Quyết định", "Khám phá"],
+    "meaning": {
+      "upright": "Bạn đang lên kế hoạch cho tương lai dài hạn. Thế giới nằm trong tay bạn, hãy mở rộng tầm nhìn.",
+      "reversed": "Sợ hãi những điều chưa biết, kế hoạch kém hoặc thiếu đam mê."
+    }
+  },
+  {
+    "id": "w03",
+    "name": "Three of Wands",
+    "name_vi": "Ba Gậy",
+    "image": "assets/images/w03.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Mở rộng", "Hợp tác", "Tăng trưởng", "Chờ đợi"],
+    "meaning": {
+      "upright": "Kế hoạch của bạn đang đi vào guồng quay. Sự mở rộng và cơ hội quốc tế có thể xuất hiện.",
+      "reversed": "Gặp trở ngại bất ngờ, chậm trễ hoặc thất vọng với kết quả ban đầu."
+    }
+  },
+  {
+    "id": "w04",
+    "name": "Four of Wands",
+    "name_vi": "Bốn Gậy",
+    "image": "assets/images/w04.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Ăn mừng", "Hạnh phúc", "Nhà cửa", "Cộng đồng"],
+    "meaning": {
+      "upright": "Thời điểm của niềm vui, ăn mừng chiến thắng hoặc sự ổn định trong gia đình.",
+      "reversed": "Mâu thuẫn gia đình, cảm giác không được chào đón hoặc sự kiện bị hủy bỏ."
+    }
+  },
+  {
+    "id": "w05",
+    "name": "Five of Wands",
+    "name_vi": "Năm Gậy",
+    "image": "assets/images/w05.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Xung đột", "Cạnh tranh", "Bất đồng", "Căng thẳng"],
+    "meaning": {
+      "upright": "Sự cạnh tranh hoặc mâu thuẫn nhỏ đang diễn ra. Nó ồn ào nhưng cần thiết để tìm ra giải pháp tốt nhất.",
+      "reversed": "Tránh né xung đột, hoặc sự cạnh tranh leo thang thành thù địch."
+    }
+  },
+  {
+    "id": "w06",
+    "name": "Six of Wands",
+    "name_vi": "Sáu Gậy",
+    "image": "assets/images/w06.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Chiến thắng", "Công nhận", "Tự hào", "Thành công"],
+    "meaning": {
+      "upright": "Sự thành công rực rỡ và được công chúng ghi nhận. Bạn là người chiến thắng.",
+      "reversed": "Thất bại, kiêu ngạo quá mức hoặc vinh quang ngắn ngủi."
+    }
+  },
+  {
+    "id": "w07",
+    "name": "Seven of Wands",
+    "name_vi": "Bảy Gậy",
+    "image": "assets/images/w07.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Phòng thủ", "Thách thức", "Kiên định", "Bảo vệ"],
+    "meaning": {
+      "upright": "Bạn đang ở thế phải bảo vệ vị trí hoặc quan điểm của mình trước sự tấn công của người khác.",
+      "reversed": "Bỏ cuộc, bị áp đảo hoặc cảm thấy kiệt sức vì phải đấu tranh liên tục."
+    }
+  },
+  {
+    "id": "w08",
+    "name": "Eight of Wands",
+    "name_vi": "Tám Gậy",
+    "image": "assets/images/w08.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Tốc độ", "Hành động nhanh", "Tin tức", "Di chuyển"],
+    "meaning": {
+      "upright": "Mọi thứ diễn ra rất nhanh. Tin tức đến dồn dập hoặc một chuyến đi bất ngờ.",
+      "reversed": "Trì hoãn, thất vọng, lỡ mất cơ hội hoặc hành động hấp tấp gây lỗi."
+    }
+  },
+  {
+    "id": "w09",
+    "name": "Nine of Wands",
+    "name_vi": "Chín Gậy",
+    "image": "assets/images/w09.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Kiên trì", "Phòng bị", "Mệt mỏi", "Sức bền"],
+    "meaning": {
+      "upright": "Bạn đã mệt mỏi nhưng đừng bỏ cuộc. Chỉ còn một thử thách cuối cùng nữa thôi.",
+      "reversed": "Kiệt sức, không còn ý chí chiến đấu hoặc hoang tưởng về kẻ thù."
+    }
+  },
+  {
+    "id": "w10",
+    "name": "Ten of Wands",
+    "name_vi": "Mười Gậy",
+    "image": "assets/images/w10.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Gánh nặng", "Trách nhiệm", "Áp lực", "Làm quá sức"],
+    "meaning": {
+      "upright": "Bạn đang gánh quá nhiều trách nhiệm trên vai. Hãy học cách san sẻ hoặc buông bỏ bớt.",
+      "reversed": "Sụp đổ dưới áp lực, hoặc nỗ lực rũ bỏ gánh nặng không cần thiết."
+    }
+  },
+  {
+    "id": "w11",
+    "name": "Page of Wands",
+    "name_vi": "Tiểu Đồng Gậy",
+    "image": "assets/images/w11.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Khám phá", "Tin tức vui", "Ý tưởng mới", "Năng động"],
+    "meaning": {
+      "upright": "Một người trẻ đầy nhiệt huyết mang đến tin vui hoặc ý tưởng sáng tạo mới mẻ.",
+      "reversed": "Tin xấu, thiếu ý tưởng, chần chừ hoặc người trẻ gây rối."
+    }
+  },
+  {
+    "id": "w12",
+    "name": "Knight of Wands",
+    "name_vi": "Hiệp Sĩ Gậy",
+    "image": "assets/images/w12.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Phiêu lưu", "Năng lượng", "Đam mê", "Bốc đồng"],
+    "meaning": {
+      "upright": "Hành động táo bạo, đầy đam mê và thích phiêu lưu. Mọi thứ diễn ra sôi nổi.",
+      "reversed": "Hấp tấp, liều lĩnh, dễ nổi giận hoặc phân tán năng lượng."
+    }
+  },
+  {
+    "id": "w13",
+    "name": "Queen of Wands",
+    "name_vi": "Nữ Hoàng Gậy",
+    "image": "assets/images/w13.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Tự tin", "Thu hút", "Độc lập", "Sôi nổi"],
+    "meaning": {
+      "upright": "Người phụ nữ tự tin, quyến rũ và tràn đầy năng lượng. Sự lạc quan và khả năng lãnh đạo.",
+      "reversed": "Ghen tuông, ích kỷ, đòi hỏi sự chú ý hoặc mất tự tin."
+    }
+  },
+  {
+    "id": "w14",
+    "name": "King of Wands",
+    "name_vi": "Vua Gậy",
+    "image": "assets/images/w14.jpg",
+    "type": "minor",
+    "suit": "wands",
+    "keywords": ["Tầm nhìn", "Lãnh đạo", "Doanh nhân", "Danh dự"],
+    "meaning": {
+      "upright": "Nhà lãnh đạo có tầm nhìn xa trông rộng. Sự lôi cuốn và khả năng truyền cảm hứng cho người khác.",
+      "reversed": "Độc đoán, bốc đồng, đặt kỳ vọng quá cao hoặc hung hăng."
+    }
+  },
+  {
+    "id": "c01",
+    "name": "Ace of Cups",
+    "name_vi": "Át Ly",
+    "image": "assets/images/c01.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Tình yêu mới", "Cảm xúc", "Trực giác", "Sáng tạo"],
+    "meaning": {
+      "upright": "Khởi đầu của một tình yêu mới hoặc cảm xúc thăng hoa. Trái tim bạn đang mở cửa đón nhận hạnh phúc.",
+      "reversed": "Cảm xúc bị kìm nén, tình yêu đơn phương hoặc sự trống rỗng trong tâm hồn."
+    }
+  },
+  {
+    "id": "c02",
+    "name": "Two of Cups",
+    "name_vi": "Hai Ly",
+    "image": "assets/images/c02.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Kết nối", "Đối tác", "Hấp dẫn", "Thống nhất"],
+    "meaning": {
+      "upright": "Sự kết nối sâu sắc giữa hai người, có thể là tình yêu hoặc đối tác ăn ý. Sự hòa hợp tuyệt vời.",
+      "reversed": "Mất kết nối, tan vỡ, hiểu lầm hoặc mất cân bằng trong mối quan hệ."
+    }
+  },
+  {
+    "id": "c03",
+    "name": "Three of Cups",
+    "name_vi": "Ba Ly",
+    "image": "assets/images/c03.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Ăn mừng", "Tình bạn", "Cộng đồng", "Vui vẻ"],
+    "meaning": {
+      "upright": "Thời gian để tụ tập bạn bè, ăn mừng thành công và tận hưởng niềm vui cuộc sống.",
+      "reversed": "Tiệc tùng quá đà, chuyện ngồi lê đôi mách hoặc cảm thấy bị cô lập khỏi nhóm bạn."
+    }
+  },
+  {
+    "id": "c04",
+    "name": "Four of Cups",
+    "name_vi": "Bốn Ly",
+    "image": "assets/images/c04.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Thờ ơ", "Chán nản", "Bỏ lỡ", "Suy ngẫm"],
+    "meaning": {
+      "upright": "Cảm thấy chán nản và thờ ơ với mọi thứ xung quanh. Bạn đang từ chối cơ hội vì mải nhìn vào những gì đã mất.",
+      "reversed": "Tỉnh ngộ, nắm bắt cơ hội mới hoặc thoát khỏi sự trầm cảm."
+    }
+  },
+  {
+    "id": "c05",
+    "name": "Five of Cups",
+    "name_vi": "Năm Ly",
+    "image": "assets/images/c05.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Mất mát", "Hối tiếc", "Đau buồn", "Thất vọng"],
+    "meaning": {
+      "upright": "Tập trung vào nỗi đau và sự mất mát. Đừng khóc vì những chiếc ly đã đổ, vẫn còn 2 chiếc ly đứng vững phía sau.",
+      "reversed": "Chấp nhận mất mát, chữa lành vết thương và sẵn sàng bước tiếp."
+    }
+  },
+  {
+    "id": "c06",
+    "name": "Six of Cups",
+    "name_vi": "Sáu Ly",
+    "image": "assets/images/c06.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Hoài niệm", "Tuổi thơ", "Ngây thơ", "Gặp lại"],
+    "meaning": {
+      "upright": "Những ký ức đẹp đẽ từ quá khứ ùa về. Sự gặp lại người cũ hoặc tìm lại niềm vui ngây thơ.",
+      "reversed": "Mắc kẹt trong quá khứ, không chịu trưởng thành hoặc lý tưởng hóa quá khứ."
+    }
+  },
+  {
+    "id": "c07",
+    "name": "Seven of Cups",
+    "name_vi": "Bảy Ly",
+    "image": "assets/images/c07.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Ảo tưởng", "Lựa chọn", "Mơ mộng", "Mong muốn"],
+    "meaning": {
+      "upright": "Có quá nhiều lựa chọn nhưng cẩn thận với ảo ảnh. Không phải cái gì lấp lánh cũng là vàng.",
+      "reversed": "Nhìn rõ thực tế, đưa ra quyết định dứt khoát và thoát khỏi mộng tưởng."
+    }
+  },
+  {
+    "id": "c08",
+    "name": "Eight of Cups",
+    "name_vi": "Tám Ly",
+    "image": "assets/images/c08.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Bỏ đi", "Tìm kiếm", "Thất vọng", "Rời xa"],
+    "meaning": {
+      "upright": "Rời bỏ một tình huống hoặc mối quan hệ không còn mang lại hạnh phúc để đi tìm ý nghĩa cao hơn.",
+      "reversed": "Sợ thay đổi, cố gắng níu kéo một tình huống vô vọng hoặc bỏ cuộc quá sớm."
+    }
+  },
+  {
+    "id": "c09",
+    "name": "Nine of Cups",
+    "name_vi": "Chín Ly",
+    "image": "assets/images/c09.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Thỏa mãn", "Hạnh phúc", "Ước nguyện", "Biết ơn"],
+    "meaning": {
+      "upright": "Lá bài 'Ước gì được nấy'. Cảm giác thỏa mãn, hạnh phúc và sung túc về mặt cảm xúc.",
+      "reversed": "Tham lam, tự mãn hoặc đạt được điều mình muốn nhưng vẫn thấy trống rỗng."
+    }
+  },
+  {
+    "id": "c10",
+    "name": "Ten of Cups",
+    "name_vi": "Mười Ly",
+    "image": "assets/images/c10.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Viên mãn", "Hạnh phúc gia đình", "Hòa hợp", "Trọn vẹn"],
+    "meaning": {
+      "upright": "Hạnh phúc gia đình viên mãn. Một kết thúc có hậu trong tình cảm và sự hòa hợp tuyệt đối.",
+      "reversed": "Gia đình lục đục, bề ngoài hạnh phúc nhưng bên trong rạn nứt hoặc xa cách."
+    }
+  },
+  {
+    "id": "c11",
+    "name": "Page of Cups",
+    "name_vi": "Tiểu Đồng Ly",
+    "image": "assets/images/c11.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Tin vui", "Sáng tạo", "Trực giác", "Mơ mộng"],
+    "meaning": {
+      "upright": "Một thông điệp về tình yêu hoặc sự sáng tạo. Giữ tâm hồn cởi mở và tò mò như một đứa trẻ.",
+      "reversed": "Sự non nớt trong tình cảm, thất vọng về tin tức hoặc bị chặn dòng cảm hứng sáng tạo."
+    }
+  },
+  {
+    "id": "c12",
+    "name": "Knight of Cups",
+    "name_vi": "Hiệp Sĩ Ly",
+    "image": "assets/images/c12.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Lãng mạn", "Quyến rũ", "Theo đuổi", "Lý tưởng"],
+    "meaning": {
+      "upright": "Một người lãng mạn, quyến rũ đang đến. Lời mời hoặc đề nghị hấp dẫn về mặt tình cảm.",
+      "reversed": "Người hay thay đổi, ghen tuông vô cớ hoặc hứa suông mà không làm."
+    }
+  },
+  {
+    "id": "c13",
+    "name": "Queen of Cups",
+    "name_vi": "Nữ Hoàng Ly",
+    "image": "assets/images/c13.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Thấu cảm", "Chăm sóc", "Trực giác", "Dịu dàng"],
+    "meaning": {
+      "upright": "Người phụ nữ giàu lòng trắc ẩn, nhạy cảm và luôn lắng nghe. Hãy tin vào trực giác của bạn.",
+      "reversed": "Sự phụ thuộc cảm xúc, thao túng người khác hoặc quá nhạy cảm dẫn đến tổn thương."
+    }
+  },
+  {
+    "id": "c14",
+    "name": "King of Cups",
+    "name_vi": "Vua Ly",
+    "image": "assets/images/c14.jpg",
+    "type": "minor",
+    "suit": "cups",
+    "keywords": ["Cân bằng", "Kiểm soát cảm xúc", "Rộng lượng", "Khôn ngoan"],
+    "meaning": {
+      "upright": "Sự trưởng thành về cảm xúc. Bạn kiểm soát tốt tình cảm của mình và là chỗ dựa vững chắc cho người khác.",
+      "reversed": "Thao túng cảm xúc, ủ rũ, nghiện ngập hoặc lạnh lùng tàn nhẫn."
+    }
+  },
+  {
+    "id": "s01",
+    "name": "Ace of Swords",
+    "name_vi": "Át Kiếm",
+    "image": "assets/images/s01.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Sự thật", "Rõ ràng", "Ý tưởng mới", "Chiến thắng"],
+    "meaning": {
+      "upright": "Sự đột phá về tư duy. Sự thật được phơi bày rõ ràng và sắc bén. Một ý tưởng tuyệt vời xuất hiện.",
+      "reversed": "Suy nghĩ rối rắm, nhầm lẫn hoặc lời nói gây tổn thương."
+    }
+  },
+  {
+    "id": "s02",
+    "name": "Two of Swords",
+    "name_vi": "Hai Kiếm",
+    "image": "assets/images/s02.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Bế tắc", "Lưỡng lự", "Che giấu", "Tránh né"],
+    "meaning": {
+      "upright": "Đứng giữa hai lựa chọn khó khăn và không dám quyết định. Bạn đang bịt mắt làm ngơ trước sự thật.",
+      "reversed": "Buộc phải đưa ra quyết định, sự thật lộ diện hoặc thoát khỏi sự bế tắc."
+    }
+  },
+  {
+    "id": "s03",
+    "name": "Three of Swords",
+    "name_vi": "Ba Kiếm",
+    "image": "assets/images/s03.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Đau khổ", "Tan vỡ", "Tổn thương", "Buồn bã"],
+    "meaning": {
+      "upright": "Nỗi đau lòng sâu sắc, sự chia ly hoặc phản bội. Cần chấp nhận nỗi đau để chữa lành.",
+      "reversed": "Bắt đầu hồi phục sau tổn thương, tha thứ hoặc nỗi đau đang dần nguôi ngoai."
+    }
+  },
+  {
+    "id": "s04",
+    "name": "Four of Swords",
+    "name_vi": "Bốn Kiếm",
+    "image": "assets/images/s04.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Nghỉ ngơi", "Hồi phục", "Tĩnh lặng", "Suy ngẫm"],
+    "meaning": {
+      "upright": "Đã đến lúc nghỉ ngơi sau trận chiến. Hãy rút lui để hồi phục năng lượng và tinh thần.",
+      "reversed": "Kiệt sức, quay lại làm việc quá sớm hoặc cảm thấy bồn chồn không yên."
+    }
+  },
+  {
+    "id": "s05",
+    "name": "Five of Swords",
+    "name_vi": "Năm Kiếm",
+    "image": "assets/images/s05.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Thất bại", "Phản bội", "Chiến thắng rỗng", "Mâu thuẫn"],
+    "meaning": {
+      "upright": "Chiến thắng bằng mọi giá nhưng mất đi lòng tin. Sự tranh cãi, bắt nạt hoặc cảm giác bị chơi xấu.",
+      "reversed": "Muốn hòa giải, hối hận về hành động quá khứ hoặc chấp nhận thất bại để bình yên."
+    }
+  },
+  {
+    "id": "s06",
+    "name": "Six of Swords",
+    "name_vi": "Sáu Kiếm",
+    "image": "assets/images/s06.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Chuyển tiếp", "Rời bỏ", "Bình yên", "Hồi phục"],
+    "meaning": {
+      "upright": "Rời bỏ vùng nước dữ để đến vùng nước êm đềm hơn. Một chuyến đi hoặc sự thay đổi cần thiết dù buồn bã.",
+      "reversed": "Khó khăn trong việc thay đổi, mang theo hành lý cảm xúc nặng nề hoặc chuyến đi bị hoãn."
+    }
+  },
+  {
+    "id": "s07",
+    "name": "Seven of Swords",
+    "name_vi": "Bảy Kiếm",
+    "image": "assets/images/s07.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Lén lút", "Dối trá", "Chiến thuật", "Trốn tránh"],
+    "meaning": {
+      "upright": "Hành động lén lút hoặc dùng mưu mẹo để đạt mục đích. Cẩn thận bị mất trộm hoặc bị lừa dối.",
+      "reversed": "Thú nhận sự thật, bị bắt quả tang hoặc thay đổi chiến thuật."
+    }
+  },
+  {
+    "id": "s08",
+    "name": "Eight of Swords",
+    "name_vi": "Tám Kiếm",
+    "image": "assets/images/s08.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Bế tắc", "Tự trói buộc", "Sợ hãi", "Hoang mang"],
+    "meaning": {
+      "upright": "Cảm thấy bị mắc kẹt và không lối thoát. Thực ra sự trói buộc này do chính suy nghĩ sợ hãi của bạn tạo ra.",
+      "reversed": "Tìm ra giải pháp, thoát khỏi sự kìm kẹp của tâm trí và nhìn thấy ánh sáng."
+    }
+  },
+  {
+    "id": "s09",
+    "name": "Nine of Swords",
+    "name_vi": "Chín Kiếm",
+    "image": "assets/images/s09.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Lo âu", "Mất ngủ", "Ác mộng", "Hối hận"],
+    "meaning": {
+      "upright": "Nỗi lo lắng tột độ khiến bạn mất ngủ. Áp lực tinh thần và những suy nghĩ tiêu cực đang hành hạ bạn.",
+      "reversed": "Tìm kiếm sự giúp đỡ, nỗi lo lắng giảm bớt hoặc đối mặt với sự thật."
+    }
+  },
+  {
+    "id": "s10",
+    "name": "Ten of Swords",
+    "name_vi": "Mười Kiếm",
+    "image": "assets/images/s10.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Kết thúc", "Phản bội", "Đau đớn", "Đáy vực"],
+    "meaning": {
+      "upright": "Sự kết thúc đau đớn, bị đâm sau lưng. Nhưng tin tốt là bạn không thể đau hơn được nữa, chỉ có thể đi lên.",
+      "reversed": "Sự hồi sinh, thoát khỏi tình trạng tồi tệ nhất và bắt đầu lại."
+    }
+  },
+  {
+    "id": "s11",
+    "name": "Page of Swords",
+    "name_vi": "Tiểu Đồng Kiếm",
+    "image": "assets/images/s11.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Tò mò", "Thông tin", "Sắc sảo", "Thận trọng"],
+    "meaning": {
+      "upright": "Một người trẻ thông minh, tò mò và đầy ý tưởng. Cần thu thập thông tin và suy nghĩ logic.",
+      "reversed": "Tin đồn ác ý, nói mà không làm hoặc hành động bốc đồng thiếu suy nghĩ."
+    }
+  },
+  {
+    "id": "s12",
+    "name": "Knight of Swords",
+    "name_vi": "Hiệp Sĩ Kiếm",
+    "image": "assets/images/s12.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Hành động", "Vội vã", "Tham vọng", "Thẳng thắn"],
+    "meaning": {
+      "upright": "Hành động nhanh chóng và quyết đoán. Lao vào mục tiêu với tốc độ cao và trí tuệ sắc bén.",
+      "reversed": "Hấp tấp, liều lĩnh, thô lỗ hoặc bỏ dở giữa chừng."
+    }
+  },
+  {
+    "id": "s13",
+    "name": "Queen of Swords",
+    "name_vi": "Nữ Hoàng Kiếm",
+    "image": "assets/images/s13.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Độc lập", "Sắc sảo", "Công bằng", "Lạnh lùng"],
+    "meaning": {
+      "upright": "Người phụ nữ thông minh, độc lập và phán đoán dựa trên lý trí chứ không phải cảm xúc. Sự thẳng thắn.",
+      "reversed": "Cay nghiệt, lạnh lùng, phán xét người khác hoặc để cảm xúc che mờ lý trí."
+    }
+  },
+  {
+    "id": "s14",
+    "name": "King of Swords",
+    "name_vi": "Vua Kiếm",
+    "image": "assets/images/s14.jpg",
+    "type": "minor",
+    "suit": "swords",
+    "keywords": ["Quyền lực", "Trí tuệ", "Sự thật", "Kỷ luật"],
+    "meaning": {
+      "upright": "Đỉnh cao của trí tuệ và quyền lực. Một nhà lãnh đạo công minh, logic và luôn tìm kiếm sự thật.",
+      "reversed": "Lạm dụng quyền lực, độc tài, thao túng hoặc tàn nhẫn."
+    }
+  },
+  {
+    "id": "p01",
+    "name": "Ace of Pentacles",
+    "name_vi": "Át Tiền",
+    "image": "assets/images/p01.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Cơ hội mới", "Thịnh vượng", "Tài lộc", "Ổn định"],
+    "meaning": {
+      "upright": "Cơ hội mới về tài chính hoặc công việc đang đến. Hạt giống của sự thịnh vượng đã được gieo.",
+      "reversed": "Cơ hội bị bỏ lỡ, đầu tư rủi ro hoặc thiếu kế hoạch tài chính."
+    }
+  },
+  {
+    "id": "p02",
+    "name": "Two of Pentacles",
+    "name_vi": "Hai Tiền",
+    "image": "assets/images/p02.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Cân bằng", "Thích nghi", "Quản lý", "Linh hoạt"],
+    "meaning": {
+      "upright": "Bạn đang cố gắng cân bằng nhiều trách nhiệm hoặc tài chính. Hãy linh hoạt để giữ mọi thứ trôi chảy.",
+      "reversed": "Mất cân bằng, rối loạn tài chính hoặc gánh quá nhiều việc cùng lúc."
+    }
+  },
+  {
+    "id": "p03",
+    "name": "Three of Pentacles",
+    "name_vi": "Ba Tiền",
+    "image": "assets/images/p03.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Hợp tác", "Kỹ năng", "Chất lượng", "Học hỏi"],
+    "meaning": {
+      "upright": "Làm việc nhóm hiệu quả. Sự công nhận năng lực chuyên môn và xây dựng nền tảng vững chắc.",
+      "reversed": "Thiếu sự hợp tác, làm việc cẩu thả hoặc không có động lực phát triển."
+    }
+  },
+  {
+    "id": "p04",
+    "name": "Four of Pentacles",
+    "name_vi": "Bốn Tiền",
+    "image": "assets/images/p04.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Tiết kiệm", "Kiểm soát", "Ổn định", "Keo kiệt"],
+    "meaning": {
+      "upright": "Giữ chặt tài sản và sự ổn định. Cẩn thận đừng để sự tiết kiệm biến thành keo kiệt và sợ hãi.",
+      "reversed": "Tiêu xài hoang phí, hoặc học cách buông bỏ vật chất để thoải mái hơn."
+    }
+  },
+  {
+    "id": "p05",
+    "name": "Five of Pentacles",
+    "name_vi": "Năm Tiền",
+    "image": "assets/images/p05.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Khó khăn", "Nghèo túng", "Cô đơn", "Bệnh tật"],
+    "meaning": {
+      "upright": "Giai đoạn khó khăn về tài chính hoặc sức khỏe. Cảm giác bị bỏ rơi, nhưng sự giúp đỡ luôn ở gần nếu bạn chịu mở lời.",
+      "reversed": "Sự phục hồi sau khó khăn, trả hết nợ nần hoặc tìm thấy ánh sáng hy vọng."
+    }
+  },
+  {
+    "id": "p06",
+    "name": "Six of Pentacles",
+    "name_vi": "Sáu Tiền",
+    "image": "assets/images/p06.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Cho đi", "Nhận lại", "Từ thiện", "Chia sẻ"],
+    "meaning": {
+      "upright": "Sự hào phóng và chia sẻ. Bạn có thể là người cho hoặc người nhận, hãy cân bằng cán cân này.",
+      "reversed": "Nợ nần, sự ích kỷ hoặc cho đi với mục đích vụ lợi."
+    }
+  },
+  {
+    "id": "p07",
+    "name": "Seven of Pentacles",
+    "name_vi": "Bảy Tiền",
+    "image": "assets/images/p07.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Kiên nhẫn", "Đầu tư", "Chờ đợi", "Đánh giá"],
+    "meaning": {
+      "upright": "Đã làm việc chăm chỉ, giờ là lúc chờ đợi thành quả. Hãy kiên nhẫn và đánh giá lại tiến độ.",
+      "reversed": "Công sức đổ sông đổ bể, thiếu kiên nhẫn hoặc đầu tư sai chỗ."
+    }
+  },
+  {
+    "id": "p08",
+    "name": "Eight of Pentacles",
+    "name_vi": "Tám Tiền",
+    "image": "assets/images/p08.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Chăm chỉ", "Tay nghề", "Chi tiết", "Tập trung"],
+    "meaning": {
+      "upright": "Làm việc chăm chỉ để nâng cao tay nghề. Sự tỉ mỉ sẽ mang lại thành công vững chắc.",
+      "reversed": "Làm việc qua loa, thiếu tham vọng hoặc quá chú tâm vào chi tiết nhỏ mà quên bức tranh lớn."
+    }
+  },
+  {
+    "id": "p09",
+    "name": "Nine of Pentacles",
+    "name_vi": "Chín Tiền",
+    "image": "assets/images/p09.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Sung túc", "Độc lập", "Tận hưởng", "Sang trọng"],
+    "meaning": {
+      "upright": "Tận hưởng thành quả lao động. Sự độc lập tài chính, sung túc và cuộc sống sang trọng.",
+      "reversed": "Phụ thuộc tài chính, sống xa hoa quá mức hoặc làm việc quá nhiều quên tận hưởng."
+    }
+  },
+  {
+    "id": "p10",
+    "name": "Ten of Pentacles",
+    "name_vi": "Mười Tiền",
+    "image": "assets/images/p10.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Di sản", "Gia đình", "Thịnh vượng", "Bền vững"],
+    "meaning": {
+      "upright": "Sự thịnh vượng lâu dài cho gia đình và thế hệ sau. Di sản, thừa kế và sự ổn định tuyệt đối.",
+      "reversed": "Tranh chấp tài sản gia đình, phá sản hoặc mất đi sự ổn định."
+    }
+  },
+  {
+    "id": "p11",
+    "name": "Page of Pentacles",
+    "name_vi": "Tiểu Đồng Tiền",
+    "image": "assets/images/p11.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Học hỏi", "Cơ hội mới", "Thực tế", "Tin tức"],
+    "meaning": {
+      "upright": "Một cơ hội học tập hoặc kiếm tiền mới. Tinh thần ham học hỏi và thực tế.",
+      "reversed": "Thiếu tập trung, lười biếng hoặc bỏ lỡ cơ hội vì không thực tế."
+    }
+  },
+  {
+    "id": "p12",
+    "name": "Knight of Pentacles",
+    "name_vi": "Hiệp Sĩ Tiền",
+    "image": "assets/images/p12.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Cần cù", "Trách nhiệm", "Kiên định", "Thận trọng"],
+    "meaning": {
+      "upright": "Người làm việc chăm chỉ, đáng tin cậy nhưng hơi chậm chạp. Tiến chậm nhưng chắc.",
+      "reversed": "Lười biếng, trì trệ, cứng đầu hoặc quá ám ảnh với công việc."
+    }
+  },
+  {
+    "id": "p13",
+    "name": "Queen of Pentacles",
+    "name_vi": "Nữ Hoàng Tiền",
+    "image": "assets/images/p13.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Nuôi dưỡng", "Thực tế", "Sung túc", "Chăm sóc"],
+    "meaning": {
+      "upright": "Người phụ nữ của gia đình, giỏi quản lý tài chính và chăm sóc người khác. Sự ấm áp và an toàn.",
+      "reversed": "Quá lo lắng về vật chất, bỏ bê bản thân hoặc ghen tị với người khác."
+    }
+  },
+  {
+    "id": "p14",
+    "name": "King of Pentacles",
+    "name_vi": "Vua Tiền",
+    "image": "assets/images/p14.jpg",
+    "type": "minor",
+    "suit": "pentacles",
+    "keywords": ["Giàu có", "Thành đạt", "Lãnh đạo", "Bảo đảm"],
+    "meaning": {
+      "upright": "Đỉnh cao của sự nghiệp và tài chính. Một nhà lãnh đạo tài ba, giàu có và hào phóng.",
+      "reversed": "Tham lam, độc đoán, dùng tiền để kiểm soát hoặc phá sản."
+    }
+  }
+]
